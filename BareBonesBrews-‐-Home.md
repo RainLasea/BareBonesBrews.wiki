@@ -24,9 +24,9 @@ Recipes show up in JEI, REI, and EMI. Jade shows what is in a cauldron.
 
 ## Custom content
 
-- [Custom recipes](Custom-recipes): recipe fields, overriding a default recipe, heat source configuration
-- [KubeJS](KubeJS): writing recipes and editing tags from a script
-- [Resource packs](Resource-packs): item textures and names
+- [Custom recipes](Custom - recipes): recipe fields, overriding a default recipe, heat source configuration
+- [KubeJS](Custom - KubeJS): writing recipes and editing tags from a script
+- [Resource packs](Custom - Resource packs): item textures and names
 
 ## Configuration
 

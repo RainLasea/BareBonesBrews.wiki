@@ -24,9 +24,9 @@ Recipes show up in JEI, REI, and EMI. Jade shows what is in a cauldron.
 
 ## Custom content
 
-- [Custom recipes](Custom - recipes): recipe fields, overriding a default recipe, heat source configuration
-- [KubeJS](Custom - KubeJS): writing recipes and editing tags from a script
-- [Resource packs](Custom - Resource packs): item textures and names
+- [Custom recipes](https://github.com/RainLasea/BareBonesBrews/wiki/Custom-%E2%80%90-recipes): recipe fields, overriding a default recipe, heat source configuration
+- [KubeJS](https://github.com/RainLasea/BareBonesBrews/wiki/Custom-%E2%80%90-KubeJS): writing recipes and editing tags from a script
+- [Resource packs](https://github.com/RainLasea/BareBonesBrews/wiki/Custom-%E2%80%90-Resource-packs): item textures and names
 
 ## Configuration
 
